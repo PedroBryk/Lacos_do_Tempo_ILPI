@@ -1,0 +1,80 @@
+/* Layout padrão (desktop) */
+.sobre__container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: #efa49d;
+    padding: 2rem;                
+    gap: 2rem;
+}
+
+.sobre__container-img img {
+    max-width: 100%;
+    height: auto;
+    
+}
+
+.sobre__container-texto {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+.sobre__container-texto-titulo h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.sobre__container-texto-texto p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.sobre__container-texto-botao {
+    margin-top: 1.5rem;
+}
+
+.quem__somos__explicados-container{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 6rem;
+}
+
+.quem__somos__icones{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #efa49d;
+    padding: 2rem;
+}
+
+/* Responsivo para tablets (largura < 1024px) */
+
+@media (max-width: 1024px) {
+    .sobre__container {
+        padding: 1rem;
+        gap: 1rem;
+        
+    }
+
+    .sobre__container-img img {
+    display: none;
+    
+    }
+
+    .quem__somos__explicados-container{
+    flex-direction: column;
+}
+
+.quem__somos__icones{
+    display: none;
+}
+
+.quem__somos__explicados-container{
+    
+    padding: 2.5rem;
+}
+    
+}
